@@ -39,14 +39,13 @@ Built and maintained backend services / REST APIs for 5+ clients (Node.js, Expre
 | [**WebWall**](https://chromewebstore.google.com/detail/webwall/lbiafkkkeifelibdhgnjciholockjlcc?hl=en) | Cross-browser productivity extension to block distractions & sync schedules | JavaScript, Chrome/Edge/Firefox APIs |
 
 ---
-
 ### Tech Stack
-
-**Languages:** Python · Java · TypeScript · JavaScript · SQL · C/C++
-**Backend & APIs:** FastAPI · Django REST Framework · Express.js · Node.js · REST APIs · Socket.IO
-**Cloud & DevOps:** AWS (EC2, S3, Lambda) · Docker · GitHub Actions CI/CD · Fly.io · Git
-**Data & ML:** PostgreSQL · MongoDB · SQLite · scikit-learn · pandas · feature engineering, ETL pipelines
-**Frontend:** React · React Native · HTML/CSS
+ 
+- **Languages:** Python, Java, TypeScript, JavaScript, Go, SQL, C/C++
+- **Backend:** FastAPI, Django REST Framework, Node.js, Express, Socket.IO
+- **ML & Data:** scikit-learn, pandas, PostgreSQL, MongoDB, SQLite, ETL pipelines
+- **Cloud & DevOps:** AWS (EC2, S3, Lambda), Azure, Docker, GitHub Actions, Fly.io
+- **Frontend:** React, React Native
 
 <div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" alt="Python" />
