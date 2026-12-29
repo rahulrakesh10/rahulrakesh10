@@ -1,71 +1,59 @@
-# Hi there, I'm Rahul
+# Hi, I'm Rahul
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-blue?style=flat-square&logo=About.me)](https://rahulrakesh10.github.io/WebsitePortfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rahulrakesh10-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulrakesh10)
-[![GitHub](https://img.shields.io/badge/GitHub-rahulrakesh10-181717?style=flat-square&logo=github)](https://github.com/rahulrakesh10)
-[![Email](https://img.shields.io/badge/Email-rahul.rakesh1012%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rahul.rakesh1012@gmail.com)
+I'm a computer science student at Western University, graduating in 2027. I build full-stack applications and machine learning tools, and I explain most things through soccer.
 
----
+[Portfolio](https://rahulrakesh.dev) | [LinkedIn](https://www.linkedin.com/in/rahulrakesh10) | [Email](mailto:rahul.rakesh1012@gmail.com)
 
-### Me
+## Starting XI
 
-I'm a Computer Science student at Western University who likes building software that fixes real, annoying, lived-in problems, not just resume filler. I recently completed a Machine Learning Engineer internship at Fly Rank and I freelance as a full-stack developer for 5+ clients.
+```text
+                   4-3-3
 
-- Building `Anomalock`, a real-time login-anomaly detection service trained on 33M+ security events
-- Shipping ML pipelines that turn raw data into automated decision-support tools in production
-- Full-stack development across React, Node.js, Django, and FastAPI
-- Freelancing end-to-end: requirements, system design, deployment, and production ops
-- Reach out via [LinkedIn](https://www.linkedin.com/in/rahulrakesh10) or email
+  TypeScript       Python          React
 
----
+       FastAPI   Django REST   Node.js
 
-### Experience
+   Git      Docker         AWS       CI/CD
 
-**Machine Learning Engineer** · Fly Rank _(Jun 2026 – Aug 2026)_
-Built a leakage-safe data pipeline over a 28,795-row dataset, benchmarked a Random Forest model against a baseline on a 5,759-row held-out split, and shipped an automated "Action Playbook" API that replaced manual review with data-driven prioritization.
+                 PostgreSQL
+```
 
-**Freelance Web Developer** · Self-Employed _(Sept 2024 – Present)_
-Built and maintained backend services / REST APIs for 5+ clients (Node.js, Express, PostgreSQL) on AWS with automated CI/CD, cutting load times by 50% through backend optimization and query tuning.
+- **In goal:** PostgreSQL. Nothing gets past a good constraint.
+- **Captain:** Python. Plays everywhere, never asks to be subbed off.
+- **On the bench:** Java, Spring Boot, ClickHouse, scikit-learn, pandas, MongoDB, Socket.IO, C++
 
----
+## Current season
 
-### Notable Projects
+**Full Stack Developer Intern, TechAvidity Business Solutions** (September 2026 to now)
+Building client applications end to end, plus AI agents that query ClickHouse and automate business workflows.
 
-| Project | What it does | Stack |
+**UX Designer and Frontend Developer Intern, The Plug Co** (October 2026 to now)
+Designing and building the companion app for Memory Box, from user research to working interfaces.
+
+**Machine Learning Engineer Intern, Fly Rank** (June to August 2026)
+Built a Python pipeline over a 28,795-row dataset, tested a Random Forest model against a baseline, and shipped an API that replaced a manual review.
+
+## Highlights
+
+| Project | What it does | Built with |
 |---|---|---|
-| **[Anomalock](https://rahulrakesh10.github.io/Anomalock/)** | Real-time login-anomaly scoring service: Isolation Forest & Random Forest on a 33M+ event dataset, 60.5% recall at a fixed 20% review budget, containerized & deployed | Python, FastAPI, PostgreSQL, Docker, scikit-learn |
-| [**Fake Out**](https://whosfake.app/) | Real-time multiplayer party game: sub-100ms latency, 99.5% uptime, 1,000+ production sessions | Node.js, TypeScript, Socket.IO, Docker |
-| **VitaLink** _(TerraHacks 2025)_ | AI healthcare assistant: Gemini-powered triage, hospital recommendation engine, 3-tier RBAC for patient data | React Native, Django REST, PostgreSQL, Gemini API |
-| [**WebWall**](https://chromewebstore.google.com/detail/webwall/lbiafkkkeifelibdhgnjciholockjlcc?hl=en) | Cross-browser productivity extension to block distractions & sync schedules | JavaScript, Chrome/Edge/Firefox APIs |
+| [Anomalock](https://github.com/rahulrakesh10/Anomalock) ([demo](https://rahulrakesh10.github.io/Anomalock/)) | Flags suspicious logins. Think VAR, but for account takeovers. | Python, FastAPI, PostgreSQL, Docker, scikit-learn |
+| [FakeOut](https://github.com/rahulrakesh10/impostor-game) ([play](https://whosfake.app/)) | A party game where one player is bluffing. Diving is encouraged. | TypeScript, Node.js, Socket.IO, Docker |
+| [VitaLink](https://github.com/abdulselamadillmohammed/terrahacks_healthcare) | Recommends a hospital based on your symptoms, travel time and wait. Built with a team in 24 hours at TerraHacks 2025. | React Native, Django REST, PostgreSQL, Gemini API |
+| [Movra](https://github.com/rahulrakesh10/Movra) ([app](https://movra-pi.vercel.app)) | Plans workouts and tracks food. Preseason, basically. | React, TypeScript, Zustand |
+| [Webwall](https://github.com/rahulrakesh10/WebWall) ([install](https://chromewebstore.google.com/detail/webwall/lbiafkkkeifelibdhgnjciholockjlcc)) | Blocks the distracting parts of websites. A solid back line for your attention span. | JavaScript, Chrome extension APIs |
 
----
-### Tech Stack
- 
-- **Languages:** Python, Java, TypeScript, JavaScript, Go, SQL, C/C++
-- **Backend:** FastAPI, Django REST Framework, Node.js, Express, Socket.IO
-- **ML & Data:** scikit-learn, pandas, PostgreSQL, MongoDB, SQLite, ETL pipelines
-- **Cloud & DevOps:** AWS (EC2, S3, Lambda), Azure, Docker, GitHub Actions, Fly.io
-- **Frontend:** React, React Native
+## The offside rule, finally explained
 
-<div>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="36" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="36" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="36" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="36" alt="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="36" alt="Django" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="36" alt="FastAPI" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="36" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="36" alt="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="36" alt="SQLite" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="36" alt="AWS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" alt="Git" />
-</div>
+```python
+def is_offside_position(attacker, ball, second_last_defender):
+    """Distance past the halfway line, towards the opponent's goal."""
+    return attacker > max(0, ball, second_last_defender)
 
----
+# Runs in O(1). VAR still takes four minutes.
+```
 
-### Certifications
-Anthropic: Claude with the Anthropic API · Claude 101 · AI Fluency
-Udemy: Intro to Cloud Computing on AWS
+## Certifications
+
+- **Anthropic:** Claude API, Claude on Vertex AI, Claude on Amazon Bedrock, MCP: Advanced Topics
+- **Udemy:** Intro to Cloud Computing on AWS, The Complete Cyber Security Course
