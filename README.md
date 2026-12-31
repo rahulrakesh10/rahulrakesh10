@@ -1,28 +1,10 @@
 # Hi, I'm Rahul
 
-I'm a computer science student at Western University, graduating in 2027. I build full-stack applications and machine learning tools, and I explain most things through soccer.
+I'm a computer science student at Western University, graduating in 2027. I build full-stack applications and machine learning tools.
 
 [Portfolio](https://rahulrakesh.dev) | [LinkedIn](https://www.linkedin.com/in/rahulrakesh10) | [Email](mailto:rahul.rakesh1012@gmail.com)
 
-## Starting XI
-
-```text
-                   4-3-3
-
-  TypeScript       Python          React
-
-       FastAPI   Django REST   Node.js
-
-   Git      Docker         AWS       CI/CD
-
-                 PostgreSQL
-```
-
-- **In goal:** PostgreSQL. Nothing gets past a good constraint.
-- **Captain:** Python. Plays everywhere, never asks to be subbed off.
-- **On the bench:** Java, Spring Boot, ClickHouse, scikit-learn, pandas, MongoDB, Socket.IO, C++
-
-## Current season
+## Experience
 
 **Full Stack Developer Intern, TechAvidity Business Solutions** (September 2026 to now)
 Building client applications end to end, plus AI agents that query ClickHouse and automate business workflows.
@@ -33,25 +15,22 @@ Designing and building the companion app for Memory Box, from user research to w
 **Machine Learning Engineer Intern, Fly Rank** (June to August 2026)
 Built a Python pipeline over a 28,795-row dataset, tested a Random Forest model against a baseline, and shipped an API that replaced a manual review.
 
-## Highlights
+## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Anomalock](https://github.com/rahulrakesh10/Anomalock) ([demo](https://rahulrakesh10.github.io/Anomalock/)) | Flags suspicious logins. Think VAR, but for account takeovers. | Python, FastAPI, PostgreSQL, Docker, scikit-learn |
-| [FakeOut](https://github.com/rahulrakesh10/impostor-game) ([play](https://whosfake.app/)) | A party game where one player is bluffing. Diving is encouraged. | TypeScript, Node.js, Socket.IO, Docker |
-| [VitaLink](https://github.com/abdulselamadillmohammed/terrahacks_healthcare) | Recommends a hospital based on your symptoms, travel time and wait. Built with a team in 24 hours at TerraHacks 2025. | React Native, Django REST, PostgreSQL, Gemini API |
-| [Movra](https://github.com/rahulrakesh10/Movra) ([app](https://movra-pi.vercel.app)) | Plans workouts and tracks food. Preseason, basically. | React, TypeScript, Zustand |
-| [Webwall](https://github.com/rahulrakesh10/WebWall) ([install](https://chromewebstore.google.com/detail/webwall/lbiafkkkeifelibdhgnjciholockjlcc)) | Blocks the distracting parts of websites. A solid back line for your attention span. | JavaScript, Chrome extension APIs |
+| [Anomalock](https://github.com/rahulrakesh10/Anomalock) ([demo](https://rahulrakesh10.github.io/Anomalock/)) | Flags suspicious logins in real time and shows why | Python, FastAPI, PostgreSQL, Docker, scikit-learn |
+| [FakeOut](https://github.com/rahulrakesh10/impostor-game) ([play](https://whosfake.app/)) | Real-time party game where one player is bluffing | TypeScript, Node.js, Socket.IO, Docker |
+| [VitaLink](https://github.com/abdulselamadillmohammed/terrahacks_healthcare) | Recommends a hospital by symptoms, travel time and wait. Built with a team in 24 hours at TerraHacks 2025 | React Native, Django REST, PostgreSQL, Gemini API |
+| [Movra](https://github.com/rahulrakesh10/Movra) ([app](https://movra-pi.vercel.app)) | Plans workouts and tracks food | React, TypeScript, Zustand |
+| [Webwall](https://github.com/rahulrakesh10/WebWall) ([install](https://chromewebstore.google.com/detail/webwall/lbiafkkkeifelibdhgnjciholockjlcc)) | Chrome extension that blocks distracting parts of websites | JavaScript, Chrome extension APIs |
 
-## The offside rule, finally explained
+## Skills
 
-```python
-def is_offside_position(attacker, ball, second_last_defender):
-    """Distance past the halfway line, towards the opponent's goal."""
-    return attacker > max(0, ball, second_last_defender)
-
-# Runs in O(1). VAR still takes four minutes.
-```
+- **Languages:** Java, Python, TypeScript, JavaScript, SQL, C/C++
+- **Web and backend:** Node.js, Express, FastAPI, Django REST Framework, Spring Boot, Socket.IO, React
+- **Data and AI:** scikit-learn, pandas, ClickHouse, PostgreSQL, MongoDB, SQLite, AI agents
+- **Cloud and tools:** AWS (EC2, S3, Lambda), Docker, GitHub Actions, Git
 
 ## Certifications
 
