@@ -1,6 +1,6 @@
 # Hi, I'm Rahul
 
-I'm a computer science student at Western University, graduating in 2027. I build full-stack applications and machine learning tools.
+I'm a computer science student at Western University, graduating in Spring of 2027. 
 
 [Portfolio](https://rahulrakesh.dev) | [LinkedIn](https://www.linkedin.com/in/rahulrakesh10) | [Email](mailto:rahul.rakesh1012@gmail.com)
 
